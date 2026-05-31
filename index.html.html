@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deluxe Restaurant & Rooms | Coimbatore Luxury Stay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .bg-mild-green { background-color: #f7faf7; }
+        .text-sage { color: #3a5034; }
+        .bg-sage { background-color: #4a6741; }
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; z-index: 100; }
+        .hero-overlay { background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)); }
+        .gallery-card img { transition: transform 0.5s ease; }
+        .gallery-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210?text=I'd%20like%20to%20enquire%20about%20a%20booking." class="whatsapp-float bg-green-600 text-white p-4 rounded-full shadow-2xl hover:bg-green-700 transition">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-bold text-sage tracking-tighter uppercase leading-none">Deluxe</span>
+                <span class="text-[10px] tracking-[0.2em] uppercase text-gray-400 font-semibold">Restaurant & Rooms</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold tracking-widest uppercase text-gray-600">
+                <a href="#home" class="hover:text-sage transition">Home</a>
+                <a href="#about" class="hover:text-sage transition">The Hotel</a>
+                <a href="#menu" class="hover:text-sage transition">Menu</a>
+                <a href="#gallery" class="hover:text-sage transition">Gallery</a>
+                <a href="#contact" class="hover:text-sage transition">Contact</a>
+            </div>
+            <a href="https://wa.me/919876543210" class="bg-sage text-white px-6 py-2 rounded-sm text-xs font-bold tracking-widest hover:bg-black transition shadow-lg">BOOK NOW</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center text-center px-4">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover" alt="Main Hotel View">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="relative z-10 text-white max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">A Sanctuary of <br>Modern Comfort</h1>
+            <p class="text-lg md:text-xl mb-10 opacity-90 font-light italic">Signature Dining & Boutique Stays in Race Course, Coimbatore</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#menu" class="bg-white text-sage px-10 py-4 font-bold text-xs uppercase tracking-widest hover:bg-sage hover:text-white transition shadow-xl">Explore Menu</a>
+                <a href="#gallery" class="bg-transparent border border-white text-white px-10 py-4 font-bold text-xs uppercase tracking-widest hover:bg-white hover:text-sage transition">View Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Menu Section (20 items) -->
+    <section id="menu" class="py-24 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-4xl text-sage mb-4 font-bold uppercase tracking-tighter">Dining Excellence</h2>
+            <p class="text-gray-500 italic">Fresh ingredients, authentic Coimbatore Kongu Nadu flavors.</p>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-x-20 gap-y-6">
+            <!-- Left Side (10 items) -->
+            <div class="space-y-4">
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Kongu Mutton Biryani</span> <span class="font-bold text-sage">₹450</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Chicken Pallipalayam Roast</span> <span class="font-bold text-sage">₹320</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Paneer Butter Masala</span> <span class="font-bold text-sage">₹280</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Chettinad Pepper Chicken</span> <span class="font-bold text-sage">₹340</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Ghee Roast Dosa</span> <span class="font-bold text-sage">₹120</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Garlic Butter Prawns</span> <span class="font-bold text-sage">₹480</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Malabar Fish Curry</span> <span class="font-bold text-sage">₹420</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Veg Pulao</span> <span class="font-bold text-sage">₹220</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Tandoori Family Platter</span> <span class="font-bold text-sage">₹850</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Mushroom Pepper Fry</span> <span class="font-bold text-sage">₹240</span></div>
+            </div>
+            <!-- Right Side (10 items) -->
+            <div class="space-y-4">
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Hyderabadi Dum Biryani</span> <span class="font-bold text-sage">₹380</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Dal Makhani Special</span> <span class="font-bold text-sage">₹260</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Dragon Chicken</span> <span class="font-bold text-sage">₹310</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Butter Naan Basket</span> <span class="font-bold text-sage">₹180</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Prawn Toasted Sizzler</span> <span class="font-bold text-sage">₹520</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Schezwan Fried Rice</span> <span class="font-bold text-sage">₹240</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Rasamalai (2 Pcs)</span> <span class="font-bold text-sage">₹140</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Brownie with Ice Cream</span> <span class="font-bold text-sage">₹190</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Signature Mocktail</span> <span class="font-bold text-sage">₹160</span></div>
+                <div class="flex justify-between border-b border-gray-100 pb-2"><span>Traditional South Meals</span> <span class="font-bold text-sage">₹200</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wellness Spa Section -->
+    <section id="spa" class="py-24 bg-mild-green px-4 text-center">
+        <h2 class="text-4xl text-sage mb-12 font-bold uppercase tracking-tighter">The Wellness Spa</h2>
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 rounded shadow-sm border-t-4 border-sage">
+                <h3 class="font-bold text-xl mb-4">Swedish Massage</h3>
+                <p class="text-3xl font-bold text-sage mb-2">₹1,800</p>
+                <p class="text-gray-400 text-sm">60 Minutes Session</p>
+            </div>
+            <div class="bg-white p-10 rounded shadow-sm border-t-4 border-sage">
+                <h3 class="font-bold text-xl mb-4">Deep Tissue</h3>
+                <p class="text-3xl font-bold text-sage mb-2">₹2,200</p>
+                <p class="text-gray-400 text-sm">60 Minutes Session</p>
+            </div>
+            <div class="bg-white p-10 rounded shadow-sm border-t-4 border-sage">
+                <h3 class="font-bold text-xl mb-4">Hot Stone</h3>
+                <p class="text-3xl font-bold text-sage mb-2">₹2,800</p>
+                <p class="text-gray-400 text-sm">90 Minutes Session</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW GALLERY SECTION (REAL PHOTOS) -->
+    <section id="gallery" class="py-24 bg-white px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-sage font-bold uppercase tracking-tighter mb-4">Our Property</h2>
+                <p class="text-gray-500">Take a virtual tour of our high-end facilities</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Lobby -->
+                <div class="gallery-card relative overflow-hidden rounded shadow-lg group h-80">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover" alt="Grand Lobby">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <h4 class="text-white font-bold text-xl uppercase tracking-widest">Grand Lobby</h4>
+                    </div>
+                </div>
+                <!-- Luxury Room -->
+                <div class="gallery-card relative overflow-hidden rounded shadow-lg group h-80">
+                    <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover" alt="Luxury Suites">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <h4 class="text-white font-bold text-xl uppercase tracking-widest">Luxury Suites</h4>
+                    </div>
+                </div>
+                <!-- Food Court -->
+                <div class="gallery-card relative overflow-hidden rounded shadow-lg group h-80">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover" alt="Food Court">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <h4 class="text-white font-bold text-xl uppercase tracking-widest">Fine Dining Area</h4>
+                    </div>
+                </div>
+                <!-- Signature Bar -->
+                <div class="gallery-card relative overflow-hidden rounded shadow-lg group h-80 lg:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80" class="w-full h-full object-cover" alt="Signature Bar">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <h4 class="text-white font-bold text-xl uppercase tracking-widest">Signature Lounge & Bar</h4>
+                    </div>
+                </div>
+                <!-- Bathroom -->
+                <div class="gallery-card relative overflow-hidden rounded shadow-lg group h-80">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover" alt="Bathroom">
+                    <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                        <h4 class="text-white font-bold text-xl uppercase tracking-widest">Ensuite Spa Bathrooms</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-sage text-white px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-5 gap-8">
+            <div class="space-y-3 p-4 bg-white/5 rounded"><p class="italic text-sm">"The lobby is breathtaking and the room service is incredibly fast."</p><h5 class="font-bold text-xs uppercase">— Ramesh Kumar</h5></div>
+            <div class="space-y-3 p-4 bg-white/5 rounded"><p class="italic text-sm">"Best bar in Coimbatore. Very elegant crowd and great music."</p><h5 class="font-bold text-xs uppercase">— Ananya Iyer</h5></div>
+            <div class="space-y-3 p-4 bg-white/5 rounded"><p class="italic text-sm">"Extremely clean bathrooms and the bed was like sleeping on a cloud."</p><h5 class="font-bold text-xs uppercase">— David Miller</h5></div>
+            <div class="space-y-3 p-4 bg-white/5 rounded"><p class="italic text-sm">"The food court offers so many varieties. The Mutton Biryani is 10/10."</p><h5 class="font-bold text-xs uppercase">— Priya Sharma</h5></div>
+            <div class="space-y-3 p-4 bg-white/5 rounded"><p class="italic text-sm">"Perfect for family stay. The spa is a real highlight of the hotel."</p><h5 class="font-bold text-xs uppercase">— Vikram Singh</h5></div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-4xl text-sage font-bold uppercase tracking-tighter mb-10">Get in Touch</h2>
+                <div class="space-y-6 text-gray-600">
+                    <p><i class="fas fa-map-marker-alt text-sage mr-4"></i> 45, Race Course Road, Coimbatore, TN 641018</p>
+                    <p><i class="fas fa-phone-alt text-sage mr-4"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope text-sage mr-4"></i> stay@deluxecoimbatore.com</p>
+                </div>
+                <div class="mt-10 flex space-x-6">
+                    <a href="#" class="text-sage text-2xl hover:text-black"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-sage text-2xl hover:text-black"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/919876543210" class="text-sage text-2xl hover:text-black"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="h-96 rounded shadow-2xl overflow-hidden border-8 border-mild-green grayscale hover:grayscale-0 transition duration-700">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31327.46512213899!2d76.95484469733475!3d11.01170155097475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 bg-mild-green text-center text-gray-400 text-xs tracking-widest border-t uppercase">
+        © 2024 Deluxe Restaurant and Rooms Coimbatore.
+    </footer>
+
+</body>
+</html>
